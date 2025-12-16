@@ -880,7 +880,9 @@ a{
     display: none;
   }
 
- 
+ .review-right img{
+  width: fit-content;
+ }
 }
 
 @media (max-width: 767px) {
